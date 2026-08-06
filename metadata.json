@@ -1,0 +1,6 @@
+{
+  "name": "极限思想与微积分实验室",
+  "description": "解析以直代曲与无限逼近哲学，提供动态ε-δ极限沙盒、极限解题全拆解、经典应用可视化、SymPy代码引擎与AI敛散诊断。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

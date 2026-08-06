@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@import "katex/dist/katex.min.css";
+
+/* Ensure KaTeX MathML element is hidden so it doesn't cause duplicated rendered text */
+.katex-mathml {
+  display: none !important;
+}
